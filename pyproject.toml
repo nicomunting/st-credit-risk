@@ -1,6 +1,6 @@
 [tool.poetry]
 name = "st-credit-risk"
-version = "0.2.0"
+version = "0.2.1"
 description = "Credit risk data visualized using Streamlit"
 authors = ["Nico Munting <nico.munting@muntech.nl>"]
 license = "MIT License"
